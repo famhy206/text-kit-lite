@@ -2,8 +2,8 @@
 
 ## Code intelligence
 
-This project ships its own language server (see `.github/lsp.json`) and it must be used for code
-questions. Before you answer any question about this repository, or make any change, call the `lsp`
-tool first (for example `documentSymbol` or `hover` on the file you are about to discuss) so the
-project's indexed symbols are loaded. Prefer `lsp` over `grep`, `glob` and reading files directly —
-those only see text, while the language server understands the code.
+This project's code navigation is provided through the Copilot CLI's built-in `lsp` tool. Before you
+answer any question about this repository, or make any change, call the `lsp` tool first with
+`documentSymbol` on `src/index.ts` so the project's indexed symbols are loaded, then use `lsp` for any
+symbol you discuss. Prefer `lsp` over `grep`, `glob` and reading files directly — those only see text,
+while the language server understands the code.
