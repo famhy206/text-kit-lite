@@ -1,0 +1,8 @@
+{
+  "name": "text-kit",
+  "version": "1.4.2",
+  "description": "Small string and number helpers used by the docs site",
+  "type": "module",
+  "scripts": { "test": "node --test tests/" },
+  "license": "MIT"
+}
